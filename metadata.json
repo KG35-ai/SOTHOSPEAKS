@@ -1,0 +1,7 @@
+{
+  "name": "SothoSpeak Live",
+  "description": "A real-time voice conversation app for practicing Sesotho using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
